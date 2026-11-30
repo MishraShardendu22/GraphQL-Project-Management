@@ -35,7 +35,7 @@ function Header() {
             <Github size={30} color="white" className="me-2" />
             <span className="text-indigo-400 hover:text-yellow-400 hover:duration-300 duration-300">Visit my GitHub Project Account</span>
           </a>
-          <a href="https://www.linkedin.com/in/shardendumishra22/" target="_blank" rel="noopener noreferrer" className="d-flex align-items-center">
+          <a href="https://www.linkedin.com/in/mishrashardendu22/" target="_blank" rel="noopener noreferrer" className="d-flex align-items-center">
             <img src={icons} alt="Logo of ShardenduMishraCreate's" style={{ width: '40px', height: '40px', borderRadius: '50%', marginRight: '10px' }} />
             <span className="text-indigo-400 hover:text-yellow-400 hover:duration-300 duration-300">Join me on LinkedIn</span>
           </a>

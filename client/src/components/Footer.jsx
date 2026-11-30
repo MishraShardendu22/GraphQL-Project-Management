@@ -43,7 +43,7 @@ export const Footer = () => {
             <div className="space-y-3">
               <h3 className="text-lg font-semibold text-purple-300">Connect with me</h3>
               <div className="flex space-x-3">
-                <SocialLink href="https://leetcode.com/u/ShardenduMishra22/" icon={<Code className="hover:text-yellow-400 transition-colors duration-500 text-lg hover:duration-500 text-indigo-600 ease-in-out" size={24} />} label="LeetCode" text="Explore my LeetCode profile" />
+                <SocialLink href="https://leetcode.com/u/MishraShardendu22/" icon={<Code className="hover:text-yellow-400 transition-colors duration-500 text-lg hover:duration-500 text-indigo-600 ease-in-out" size={24} />} label="LeetCode" text="Explore my LeetCode profile" />
               </div>
               <div className="flex space-x-3">
                 <SocialLink href="https://github.com/ShardenduMishra22" icon={<Github className="hover:text-yellow-400 transition-colors duration-500 text-lg hover:duration-500 text-indigo-600 ease-in-out" size={24} />} label="GitHub" text="Check out my GitHub" />
